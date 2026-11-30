@@ -193,7 +193,7 @@ body {
 .hero {
     position: relative;
     min-height: 550px;
-    background: var(--forest-green) url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1920&q=80') center/cover no-repeat;
+    background: var(--forest-green) none center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;

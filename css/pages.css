@@ -7,7 +7,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--forest-green) url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=1920&q=80') center/cover no-repeat;
+    background: var(--forest-green) none center/cover no-repeat;
     margin-bottom: 4rem;
     overflow: hidden;
 }
@@ -45,31 +45,31 @@
 
 /* Page-specific hero backgrounds */
 .hero-about {
-    background-image: url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-programs {
-    background-image: url('https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-events {
-    background-image: url('https://images.unsplash.com/photo-1593113646773-028c64a8f1b8?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-ways-to-give {
-    background-image: url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-testimonials {
-    background-image: url('https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-contact {
-    background-image: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1920&q=80');
+    background-image: none;
 }
 
 .hero-gallery {
-    background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1920&q=80');
+    background-image: none;
 }
 
 /* ===== Programs Page ===== */
