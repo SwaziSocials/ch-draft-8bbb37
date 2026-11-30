@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Caring Hearts Global Mission Foundation</title>
+    <link rel="icon" type="image/png" href="Logos/Caring Hearts Logo Design-02.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Mobile responsive overrides for About page */
+        @media (max-width: 968px) {
+            /* What We Do cards - single column */
+            .what-we-do-grid {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+                max-width: 600px !important;
+            }
+
+            /* Who We Are section - single column */
+            .who-we-are-grid {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+            }
+
+            .who-we-are-grid > div:first-child {
+                order: 1;
+            }
+
+            .who-we-are-grid > div:last-child {
+                order: 2;
+            }
+
+            /* Stats boxes - single column */
+            .stats-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1rem !important;
+            }
+
+            /* Our Journey section - single column */
+            .journey-grid {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+            }
+
+            .journey-grid > div:first-child {
+                order: 2;
+            }
+
+            .journey-grid > div:last-child {
+                order: 1;
+            }
+
+            .journey-grid img {
+                height: 300px !important;
+            }
+
+            /* Journey stats grid */
+            .journey-stats-grid {
+                grid-template-columns: 1fr !important;
+                gap: 1rem !important;
+            }
+
+            /* Reduce padding on mobile */
+            .section {
+                padding: 3rem 0 !important;
+            }
+
+            /* Card padding adjustments */
+            .what-we-do-grid > div {
+                padding: 2rem 1.5rem !important;
+            }
+
+            /* Font size adjustments */
+            .what-we-do-grid h3 {
+                font-size: 1.25rem !important;
+            }
+
+            .what-we-do-grid p {
+                font-size: 0.95rem !important;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .section-title {
+                font-size: 2rem !important;
+            }
+
+            .intro-text {
+                font-size: 1rem !important;
+            }
+
+            /* Even smaller cards on tiny screens */
+            .what-we-do-grid > div {
+                padding: 1.75rem 1.25rem !important;
+            }
+
+            .wwd-icon-circle {
+                width: 70px !important;
+                height: 70px !important;
+            }
+
+            .wwd-icon-circle svg {
+                width: 35px !important;
+                height: 35px !important;
+            }
+        }
+    </style>
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="description" content="Improving lives one mission at a time">
+    <meta property="og:title" content="About Us - Caring Hearts Global Mission Foundation">
+    <meta property="og:description" content="Improving lives one mission at a time">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Logos/Caring Hearts Logo Design-02.png">
+    </head>
+<body>
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#7a1f2b;color:#fff;font:600 13px/1.4 Helvetica,Arial,sans-serif;text-align:center;padding:8px 10px;">DRAFT for review · private preview · not the live site</div>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <img src="Logos/Caring Hearts Logo Design-02.png" alt="CHGMF Logo">
+                    </div>
+                    <button class="mobile-menu-btn" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about" class="active">About</a></li>
+                        <li class="dropdown">
+                            <a href="/programs">Programs ▾</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="/programs#disaster-relief">Disaster Relief</a></li>
+                                <li><a href="/programs#service-learning">Service Learning</a></li>
+                                <li><a href="/programs#health-facility">Health Facility Sponsor</a></li>
+                                <li><a href="/programs#scholarship">Health Education Scholarship</a></li>
+                                <li><a href="/programs#community">Community Development</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="/events">Events</a></li>
+                        <li><a href="/ways-to-give">Ways to Give</a></li>
+                        <li><a href="/testimonials">Testimonials</a></li>
+                        <li><a href="/gallery">Gallery</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero hero-about">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>About Us</h1>
+            <p>Improving lives one mission at a time</p>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="section what-we-do" style="background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%); padding: 5rem 0;">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 1rem;">What We Do</h2>
+            <p class="intro-text" style="max-width: 900px; margin: 0 auto 1.5rem; text-align: center; color: #666; font-size: 1.1rem; line-height: 1.7;">
+                The Caring Hearts Global Mission Foundation aims to advocate for improved human living 
+                conditions, support global health promotion and enhance service learning.
+            </p>
+            <p class="intro-text" style="max-width: 900px; margin: 0 auto 4rem; text-align: center; font-weight: 600; color: #2D5016; font-size: 1.05rem;">
+                In collaboration with the Ministry of Health or respective entity in the country of need, 
+                the foundation aims to:
+            </p>
+            <div class="what-we-do-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; max-width: 1400px; margin: 0 auto;">
+                <!-- Health Promotion Card -->
+                <div style="background: white; border-radius: 20px; padding: 2.5rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 4px solid #B8860B; transition: all 0.3s ease; position: relative; overflow: hidden;"
+                     onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 20px 50px rgba(0,0,0,0.15)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1.1) rotate(10deg)'"
+                     onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.08)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1) rotate(0deg)'">
+                    <div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: linear-gradient(135deg, rgba(184, 134, 11, 0.05) 0%, rgba(45, 80, 22, 0.05) 100%); border-radius: 50%;"></div>
+                    <div class="wwd-icon-circle" style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #B8860B 0%, #8B6914 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 8px 20px rgba(184, 134, 11, 0.3); transition: all 0.3s ease;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.4rem; margin-bottom: 1rem; line-height: 1.3;">Health Promotion Globally</h3>
+                    <p style="color: #666; line-height: 1.8; font-size: 0.98rem;">
+                        Stimulate and advocate for health promotion globally, working to improve health 
+                        outcomes and wellness across diverse communities worldwide.
+                    </p>
+                    <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e8e8e8;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; color: #B8860B; font-weight: 600; font-size: 0.9rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 11 12 14 22 4"></polyline>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                            <span>Global Impact</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthcare Services Card -->
+                <div style="background: white; border-radius: 20px; padding: 2.5rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 4px solid #2D5016; transition: all 0.3s ease; position: relative; overflow: hidden;"
+                     onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 20px 50px rgba(0,0,0,0.15)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1.1) rotate(10deg)'"
+                     onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.08)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1) rotate(0deg)'">
+                    <div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: linear-gradient(135deg, rgba(45, 80, 22, 0.05) 0%, rgba(184, 134, 11, 0.05) 100%); border-radius: 50%;"></div>
+                    <div class="wwd-icon-circle" style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 8px 20px rgba(45, 80, 22, 0.3); transition: all 0.3s ease;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.4rem; margin-bottom: 1rem; line-height: 1.3;">Healthcare Services & Relief</h3>
+                    <p style="color: #666; line-height: 1.8; font-size: 0.98rem;">
+                        Support health care services, disaster relief and health education globally, 
+                        providing critical assistance where it's needed most.
+                    </p>
+                    <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e8e8e8;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; color: #2D5016; font-weight: 600; font-size: 0.9rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 11 12 14 22 4"></polyline>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                            <span>Emergency Response</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Learning Card -->
+                <div style="background: white; border-radius: 20px; padding: 2.5rem 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 4px solid #1a4310; transition: all 0.3s ease; position: relative; overflow: hidden;"
+                     onmouseover="this.style.transform='translateY(-12px)'; this.style.boxShadow='0 20px 50px rgba(0,0,0,0.15)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1.1) rotate(10deg)'"
+                     onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.08)'; this.querySelector('.wwd-icon-circle').style.transform='scale(1) rotate(0deg)'">
+                    <div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: linear-gradient(135deg, rgba(26, 67, 16, 0.05) 0%, rgba(184, 134, 11, 0.05) 100%); border-radius: 50%;"></div>
+                    <div class="wwd-icon-circle" style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #1a4310 0%, #0f2409 100%); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; box-shadow: 0 8px 20px rgba(26, 67, 16, 0.3); transition: all 0.3s ease;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.4rem; margin-bottom: 1rem; line-height: 1.3;">Service Learning Opportunities</h3>
+                    <p style="color: #666; line-height: 1.8; font-size: 0.98rem;">
+                        Organize and facilitate service learning and volunteer opportunities for nursing 
+                        students and other health care professionals globally.
+                    </p>
+                    <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e8e8e8;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; color: #1a4310; font-weight: 600; font-size: 0.9rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 11 12 14 22 4"></polyline>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                            <span>Professional Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <h2 class="section-title">Who We Are</h2>
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div class="who-we-are-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 3rem;">
+                    <div>
+                        <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 3rem; border-radius: 20px; color: white; box-shadow: 0 10px 30px rgba(45, 80, 22, 0.2);">
+                            <div style="font-size: 4rem; font-weight: bold; color: #B8860B; margin-bottom: 0.5rem;">2012</div>
+                            <div style="font-size: 1.25rem; opacity: 0.9;">Established</div>
+                        </div>
+                    </div>
+                    <div>
+                        <p style="color: #555; line-height: 1.8; font-size: 1.05rem; margin-bottom: 1.5rem;">
+                            Caring Hearts Global Mission Foundation is a <strong>501(c)(3) Non-Profit Service Learning Entity</strong> 
+                            dedicated to advocating for improved human living conditions, supporting global health promotion, 
+                            and enhancing service learning opportunities for healthcare professionals worldwide.
+                        </p>
+                        <div class="stats-grid" style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                            <div style="flex: 1; min-width: 150px;">
+                                <div style="font-size: 2.5rem; font-weight: bold; color: #2D5016; margin-bottom: 0.25rem;">13+</div>
+                                <div style="color: #777; font-size: 0.95rem;">Years of Service</div>
+                            </div>
+                            <div style="flex: 1; min-width: 150px;">
+                                <div style="font-size: 2.5rem; font-weight: bold; color: #2D5016; margin-bottom: 0.25rem;">5</div>
+                                <div style="color: #777; font-size: 0.95rem;">Core Programs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision, Mission, Goals Section -->
+    <section class="section" style="background: linear-gradient(180deg, #f9f9f9 0%, #ffffff 100%); padding: 5rem 0;">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 4rem;">Our Foundation</h2>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <!-- Vision Accordion Item -->
+                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #B8860B;">
+                    <div class="accordion-header" onclick="toggleAccordion('vision')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
+                         onmouseover="this.style.background='#f9f9f9'"
+                         onmouseout="this.style.background='white'">
+                        <div style="display: flex; align-items: center; gap: 1.5rem;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #2D5016, #4a7d2a); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(45, 80, 22, 0.3);">
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </div>
+                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Vision</h3>
+                        </div>
+                        <svg id="vision-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div id="vision-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
+                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
+                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
+                                Improving lives one mission at a time.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission Accordion Item -->
+                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #2D5016;">
+                    <div class="accordion-header" onclick="toggleAccordion('mission')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
+                         onmouseover="this.style.background='#f9f9f9'"
+                         onmouseout="this.style.background='white'">
+                        <div style="display: flex; align-items: center; gap: 1.5rem;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #B8860B, #d4af37); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(184, 134, 11, 0.3);">
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Mission</h3>
+                        </div>
+                        <svg id="mission-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div id="mission-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
+                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
+                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
+                                Optimally improve the health, living conditions and general education needs of 
+                                vulnerable/underserved populations globally.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Goals Accordion Item -->
+                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #4a7d2a;">
+                    <div class="accordion-header" onclick="toggleAccordion('goals')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
+                         onmouseover="this.style.background='#f9f9f9'"
+                         onmouseout="this.style.background='white'">
+                        <div style="display: flex; align-items: center; gap: 1.5rem;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #2D5016, #235a13); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(45, 80, 22, 0.3);">
+                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Goals</h3>
+                        </div>
+                        <svg id="goals-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div id="goals-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
+                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
+                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
+                                The goals of the Caring Hearts Global Mission Foundation encompass three main themes: 
+                                improved human living conditions, global health promotion and service learning through 
+                                community engagement, participation, empowerment and collaboration.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <script>
+            function toggleAccordion(id) {
+                const content = document.getElementById(id + '-content');
+                const icon = document.getElementById(id + '-icon');
+                const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+                
+                if (isOpen) {
+                    content.style.maxHeight = '0';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            }
+        </script>
+    </section>
+
+    <!-- Our History Section -->
+    <section class="section" style="background: white; padding: 5rem 0;">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 4rem;">Our Journey</h2>
+            <div style="max-width: 1100px; margin: 0 auto;">
+                <div class="journey-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem;">
+                    <div>
+                        <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.12);">
+                            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=600&q=80" alt="Our History" style="width: 100%; height: 400px; object-fit: cover;">
+                            <div style="position: absolute; top: 20px; left: 20px; background: rgba(45, 80, 22, 0.95); color: white; padding: 1rem 1.5rem; border-radius: 10px; backdrop-filter: blur(10px);">
+                                <div style="font-size: 2rem; font-weight: bold; color: #B8860B;">2012</div>
+                                <div style="font-size: 0.9rem;">Our Beginning</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+                            <div style="width: 4px; background: linear-gradient(180deg, #B8860B 0%, #2D5016 100%); border-radius: 2px;"></div>
+                            <div>
+                                <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 2rem; margin-bottom: 1.5rem;">From Humble Beginnings</h3>
+                                <p style="color: #555; line-height: 1.9; margin-bottom: 1.5rem; font-size: 1.05rem;">
+                                    Founded with a vision to make quality healthcare accessible to all, Caring Hearts Global 
+                                    Mission Foundation has grown from a small group of dedicated healthcare professionals into 
+                                    a globally recognized organization making significant impact in communities worldwide.
+                                </p>
+                                <p style="color: #555; line-height: 1.9; font-size: 1.05rem;">
+                                    Over the years, we have expanded our reach and deepened our impact, serving thousands of 
+                                    individuals and families through our comprehensive programs. Our journey has been marked by 
+                                    countless stories of transformation, resilience, and hope.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="journey-stats-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem;">
+                            <div style="background: #f0f5f0; padding: 1.5rem; border-radius: 12px; border-left: 3px solid #2D5016;">
+                                <div style="color: #2D5016; font-weight: bold; font-size: 0.85rem; margin-bottom: 0.5rem;">ESTABLISHED</div>
+                                <div style="color: #555; font-size: 1.5rem; font-weight: bold;">2012</div>
+                            </div>
+                            <div style="background: #f0f5f0; padding: 1.5rem; border-radius: 12px; border-left: 3px solid #B8860B;">
+                                <div style="color: #2D5016; font-weight: bold; font-size: 0.85rem; margin-bottom: 0.5rem;">STATUS</div>
+                                <div style="color: #555; font-size: 1.1rem; font-weight: bold;">501(c)(3) Nonprofit</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section class="section" style="background: linear-gradient(135deg, #f9f9f9 0%, #f0f5f0 100%);">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 1rem;">Our Leadership Team</h2>
+            <p class="section-intro" style="margin-bottom: 4rem; color: #666;">
+                Meet the dedicated professionals who make our mission possible
+            </p>
+            <style>
+                .team-card {
+                    background: white;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+                    transition: all 0.3s ease;
+                    display: flex;
+                    flex-direction: column;
+                }
+                .team-card:has(.collapsed) {
+                    height: 780px;
+                }
+                .team-card:nth-child(1):has(.collapsed) {
+                    height: 730px;
+                }
+                .team-card:nth-child(3):has(.collapsed) {
+                    height: 810px;
+                }
+                .team-card:hover {
+                    transform: translateY(-10px);
+                    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+                }
+                .team-card-content {
+                    padding: 2rem;
+                    color: #555;
+                    line-height: 1.8;
+                    font-size: 0.95rem;
+                    flex: 1;
+                    position: relative;
+                }
+                .team-card-content.collapsed {
+                    max-height: 410px;
+                    overflow: hidden;
+                }
+                .team-card-content.collapsed::after {
+                    content: '';
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    height: 80px;
+                    background: linear-gradient(to bottom, transparent, white);
+                }
+                .team-card-content.expanded {
+                    max-height: none;
+                    overflow: visible;
+                }
+                .read-more-btn {
+                    display: block;
+                    text-align: center;
+                    padding: 1rem 2rem;
+                    background: #f9f9f9;
+                    color: #2D5016;
+                    font-weight: 600;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    border: none;
+                    width: 100%;
+                    font-size: 0.9rem;
+                }
+                .read-more-btn:hover {
+                    background: #2D5016;
+                    color: white;
+                }
+            </style>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; max-width: 1200px; margin: 0 auto; align-items: start;">
+                <!-- Dr. Nadine Brown Farr -->
+                <div class="team-card">
+                    <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 2.5rem 2rem 3.5rem; position: relative;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 style="color: white; text-align: center; font-family: 'Merriweather', serif; font-size: 1.4rem; margin-bottom: 0.5rem;">Dr. Nadine Brown Farr</h3>
+                        <div style="text-align: center; color: #f4d03f; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px;">DNP, MPH, FNP-BC</div>
+                        <div style="background: rgba(244, 208, 63, 0.2); color: #f4d03f; padding: 0.5rem 1rem; border-radius: 20px; text-align: center; margin-top: 1rem; font-size: 0.85rem; font-weight: bold; border: 1px solid rgba(244, 208, 63, 0.3);">President</div>
+                    </div>
+                    <div class="team-card-content collapsed">
+                        <p style="margin-bottom: 1rem;">
+                            Dr. Brown Farr is a registered nurse with over thirty years of diverse nursing experience here in the United States and the Caribbean. In addition to her Public Health degree, she has completed training in Voluntary Counseling and Testing for HIV/AIDS, Disease Surveillance, Media Health Relations and practiced as a Registered Midwife in a developing country for several years. Mrs. Brown Farr is currently a Nursing Faculty who also practices part time as a Family Nurse Practitioner and Hospital Simulation Learning Center Educator. She completed her Doctor of Nursing Practice at the Southern California State University DNP Consortium, (CSU Long Beach, Fullerton, Los Angeles).
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            She is involved extensively in the community participating in various outreach and disaster preparedness programs with the LA Health Department Medical Reserve Corp, Public Health Emergency Volunteers, Shiloh Apostolic Church and St Mary's Medical Center's Community Outreach, Benefits and Advocacy. Dr. Brown Farr incorporated a non-profit organization in 2012. She coordinates and facilitate medical service-learning trips to developing countries and is sought for consultation by Universities desiring to incorporate medical missions in their curriculum.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            Dr. Brown Farr is a mentor to many individuals pursing their career paths, especially in the field of nursing. She is passionate about the care for the elderly and persons affected by HIV. Her activities integrate her love for gardening, reading, experimenting in the kitchen and travelling!
+                        </p>
+                    </div>
+                    <button class="read-more-btn" onclick="toggleReadMore(this)">Read More</button>
+                </div>
+
+                <!-- Nandrea Farr -->
+                <div class="team-card">
+                    <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 2.5rem 2rem 3.5rem; position: relative;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 style="color: white; text-align: center; font-family: 'Merriweather', serif; font-size: 1.4rem; margin-bottom: 0.5rem;">Nandrea Farr</h3>
+                        <div style="text-align: center; color: #f4d03f; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px;">BSc</div>
+                        <div style="background: rgba(244, 208, 63, 0.2); color: #f4d03f; padding: 0.5rem 1rem; border-radius: 20px; text-align: center; margin-top: 1rem; font-size: 0.85rem; font-weight: bold; border: 1px solid rgba(244, 208, 63, 0.3);">Vice President, Assistant Secretary</div>
+                    </div>
+                    <div class="team-card-content">
+                        <p style="margin-bottom: 1rem;">
+                            Ms. Farr Nandrea Farr graduated from CSU Fullerton, majoring in Kinesiology, and is working towards her doctoral degree. She is passionate about sports science, helping others exercise safely, recover from injuries, optimize performance, and improve their overall health. She also has experience volunteering in the hospital rehab unit. Nandrea has helped serve the community with cooked meals and drinks and helped put together bags of groceries for those in need. She has frequently participated in community clean-ups and assisted in making sandwiches for the homeless. Her hobbies include reading and solving combination puzzles.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Samara Duncan -->
+                <div class="team-card">
+                    <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 2.5rem 2rem 3.5rem; position: relative;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 style="color: white; text-align: center; font-family: 'Merriweather', serif; font-size: 1.4rem; margin-bottom: 0.5rem;">Samara Duncan</h3>
+                        <div style="text-align: center; color: #f4d03f; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px;">MSW</div>
+                        <div style="background: rgba(244, 208, 63, 0.2); color: #f4d03f; padding: 0.5rem 1rem; border-radius: 20px; text-align: center; margin-top: 1rem; font-size: 0.85rem; font-weight: bold; border: 1px solid rgba(244, 208, 63, 0.3);">Secretary</div>
+                    </div>
+                    <div class="team-card-content collapsed">
+                        <p style="margin-bottom: 1rem;">
+                            Samara is a strong advocate for social justice, mental wellness, and equity. After receiving a BA in Sociology and Communication at UC Santa Barbara, she began her career as an AmeriCorps member at City Year Los Angeles. She tutored and mentored high school students in a neighborhood riddled with gangs, gun violence, and poverty. Though she sought to make a change in the lives of her students, she realized that they had more of an impact on her.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            The experience at City Year aroused her passion and desire to serve others. She continued her career as an Employment Specialist at Chrysalis, an organization dedicated to serving individuals who are navigating barriers while seeking employment. Her caseload often consisted of transient persons, individuals with felonies, and inmates living in halfway houses. She assisted these marginalized groups on their path to self-sufficiency by reducing barriers, connecting them to resources, and providing consultation. She was eventually promoted to a leadership role which allowed her to obtain a seat at the decision-making table. She was able to advocate on behalf of clients and staff.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            She later went on to receive her Master of Social Work at CSU Long Beach, in which she was nominated by faculty to be placed on the Graduate Dean's List, an honor limited to one percent of the university's graduate enrollment. During her time at CSULB, she volunteered as a research assistant and interned for the City of Long Beach's Community Impact Division. She facilitated trauma-informed trainings and assisted in the human trafficking program and violence prevention initiative.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            She currently works as a school-based social worker at one of the nation's largest school districts. In her role, she provides mental health support to high school students, their families, and the school system.
+                        </p>
+                        <p style="margin-bottom: 1rem;">
+                            When she's not working, Samara continues to be a source of light to her community. She most recently volunteer with the California American Legion Auxiliary Girl State, where she served as an assistant counselor that engaged young girls in civic engagement and a service project for military veterans.
+                        </p>
+                        <p>
+                            Samara enjoys traveling, trying out new restaurants, spending time with friends, biking, painting, and pottery.
+                        </p>
+                    </div>
+                    <button class="read-more-btn" onclick="toggleReadMore(this)">Read More</button>
+                </div>
+
+                <!-- Sandra Andrews -->
+                <div class="team-card">
+                    <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 2.5rem 2rem 3.5rem; position: relative;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 style="color: white; text-align: center; font-family: 'Merriweather', serif; font-size: 1.4rem; margin-bottom: 0.5rem;">Sandra Andrews</h3>
+                        <div style="text-align: center; color: #f4d03f; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px;">Evangelist</div>
+                        <div style="background: rgba(244, 208, 63, 0.2); color: #f4d03f; padding: 0.5rem 1rem; border-radius: 20px; text-align: center; margin-top: 1rem; font-size: 0.85rem; font-weight: bold; border: 1px solid rgba(244, 208, 63, 0.3);">Treasurer</div>
+                    </div>
+                    <div class="team-card-content">
+                        <p style="margin-bottom: 1rem;">
+                            Sandra Andrews was born in the USA in the state of Arkansas. She worked in corporate America for numerous years until marriage. Because she's the mother of two girls, she spent much time volunteering at her children's school. She served on the Parent-Teacher Association Committee as secretary and as liaison for teachers/parents/students to establish a safe campus environment and budget issues. It is important for her to lead by example. She believes a "smile" can brighten anyone's day. She has used the skills she obtained in the workforce to support the church's ministry. Currently serves in her place of worship as church secretary, and Superintendent of Sunday School. Her greatest passion is outreach ministries. She believes there is no greater way to show the love of Christ than to help someone in need.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Jenelyn Morgan -->
+                <div class="team-card">
+                    <div style="background: linear-gradient(135deg, #2D5016 0%, #1a4310 100%); padding: 2.5rem 2rem 3.5rem; position: relative;">
+                        <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.2);">
+                            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 style="color: white; text-align: center; font-family: 'Merriweather', serif; font-size: 1.4rem; margin-bottom: 0.5rem;">Jenelyn Morgan</h3>
+                        <div style="text-align: center; color: #f4d03f; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px;">Missionary</div>
+                        <div style="background: rgba(244, 208, 63, 0.2); color: #f4d03f; padding: 0.5rem 1rem; border-radius: 20px; text-align: center; margin-top: 1rem; font-size: 0.85rem; font-weight: bold; border: 1px solid rgba(244, 208, 63, 0.3);">Assistant Treasurer</div>
+                    </div>
+                    <div class="team-card-content">
+                        <p>
+                            Missionary Morgan serves as Assistant Treasurer, combining her missionary experience with financial oversight to support the foundation's global health promotion and service learning initiatives.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="Logos/Caring Hearts Logo Design-02.png" alt="CHGMF Logo">
+                    </div>
+                    <p>Promoting health and creating impactive lives across communities worldwide.</p>
+                    <p style="font-style: italic; color: #B8860B; margin-top: 0.5rem;">Established 2012</p>
+                    <div class="footer-contact">
+                        <p>caringheartsgmf@gmail.com</p>
+                        <p>949-228-9857</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="/ways-to-give#volunteer">Volunteer</a></li>
+                        <li><a href="/gallery">Gallery</a></li>
+                        <li><a href="/contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/programs">Programs</a></li>
+                        <li><a href="/events">Events</a></li>
+                        <li><a href="/ways-to-give">Ways to Give</a></li>
+                        <li><a href="/testimonials">Testimonials</a></li>
+                        <li><a href="/gallery">Gallery</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Copyright 2012 - 2026 Caring Hearts Global Mission Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleReadMore(button) {
+            const card = button.closest('.team-card');
+            const content = button.previousElementSibling;
+            
+            if (content.classList.contains('collapsed')) {
+                content.classList.remove('collapsed');
+                content.classList.add('expanded');
+                button.textContent = 'Read Less';
+                card.style.height = 'auto';
+            } else {
+                content.classList.remove('expanded');
+                content.classList.add('collapsed');
+                button.textContent = 'Read More';
+                const cards = document.querySelectorAll('.team-card');
+                const cardIndex = Array.from(cards).indexOf(card);
+                if (cardIndex === 0) {
+                    card.style.height = '730px';
+                } else if (cardIndex === 2) {
+                    card.style.height = '810px';
+                } else {
+                    card.style.height = '780px';
+                }
+            }
+        }
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
