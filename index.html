@@ -12,201 +12,104 @@
     <meta property="og:description" content="Caring Hearts Global Mission Foundation: Promoting Health and Impacting Lives">
     <meta property="og:type" content="website">
     <meta property="og:image" content="Logos/Caring Hearts Logo Design-02.png">
-    </head>
+        <link rel="stylesheet" href="css/draft.css">
+</head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div style="position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#7a1f2b;color:#fff;font:600 13px/1.4 Helvetica,Arial,sans-serif;text-align:center;padding:8px 10px;">DRAFT for review · private preview · not the live site</div>
     <!-- Header -->
     <header class="header">
         <nav class="navbar">
             <div class="container">
                 <div class="nav-wrapper">
-                    <div class="logo">
-                        <img src="Logos/Caring Hearts Logo Design-01.png" alt="CHGMF Logo">
-                    </div>
+                    <div class="logo"><a href="index.html"><img src="Logos/CH-logo-refresh-v1.png" alt="Caring Hearts Global Mission Foundation, home"></a></div>
                     <button class="mobile-menu-btn" aria-label="Toggle menu">
                         <span></span>
                         <span></span>
                         <span></span>
                     </button>
                     <ul class="nav-menu">
-                        <li><a href="/" class="active">Home</a></li>
-                        <li><a href="/about">About</a></li>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li class="dropdown">
-                            <a href="/programs">Programs ▾</a>
+                            <a href="programs.html">Programs ▾</a>
                             <ul class="dropdown-menu">
-                                <li><a href="/programs#disaster-relief">Disaster Relief</a></li>
-                                <li><a href="/programs#service-learning">Service Learning</a></li>
-                                <li><a href="/programs#health-facility">Health Facility Sponsor</a></li>
-                                <li><a href="/programs#scholarship">Health Education Scholarship</a></li>
-                                <li><a href="/programs#community">Community Development</a></li>
+                                <li><a href="programs.html#disaster-relief">Disaster Relief</a></li>
+                                <li><a href="programs.html#service-learning">Service Learning</a></li>
+                                <li><a href="programs.html#health-facility">Health Facility Sponsor</a></li>
+                                <li><a href="programs.html#scholarship">Health Education Scholarship</a></li>
+                                <li><a href="programs.html#community">Community Development</a></li>
                             </ul>
                         </li>
-                        <li><a href="/events">Events</a></li>
-                        <li><a href="/ways-to-give">Ways to Give</a></li>
-                        <li><a href="/testimonials">Testimonials</a></li>
-                        <li><a href="/gallery">Gallery</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="ways-to-give.html">Ways to Give</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1>Caring Hearts Global Mission Foundation</h1>
-            <p class="tagline">Promoting Health and Impacting Lives</p>
-            <div class="hero-buttons">
-                <a href="/ways-to-give" class="btn btn-primary">Donate Now</a>
-                <a href="/about" class="btn btn-secondary">Learn More</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Who We Are Section -->
-    <section class="section who-we-are">
-        <div class="container">
-            <h2 class="section-title">Who We Are</h2>
-            <p class="section-intro">
-                Caring Hearts Global Mission Foundation is a Non-Profit Service Learning Entity that 
-                strongly believes in our vision. The Caring Hearts Global Mission Foundation aims to 
-                advocate for improved human living conditions, support global health promotion and 
-                enhance service learning.
-            </p>
-        </div>
-    </section>
-
-    <!-- Vision, Mission, Goals Accordion -->
-    <section class="section vme-section" style="background: linear-gradient(180deg, #f9f9f9 0%, #ffffff 100%); padding: 5rem 0;">
-        <div class="container">
-            <h2 class="section-title" style="margin-bottom: 4rem;">Our Foundation</h2>
-            <div style="max-width: 900px; margin: 0 auto;">
-                <!-- Vision Accordion Item -->
-                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #B8860B;">
-                    <div class="accordion-header" onclick="toggleAccordionHome('vision-home')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
-                         onmouseover="this.style.background='#f9f9f9'"
-                         onmouseout="this.style.background='white'">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #2D5016, #4a7d2a); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(45, 80, 22, 0.3);">
-                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
-                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                                    <circle cx="12" cy="12" r="3"></circle>
-                                </svg>
-                            </div>
-                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Vision</h3>
-                        </div>
-                        <svg id="vision-home-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
-                            <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                    </div>
-                    <div id="vision-home-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
-                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
-                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
-                                Improving lives one mission at a time.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Mission Accordion Item -->
-                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #2D5016;">
-                    <div class="accordion-header" onclick="toggleAccordionHome('mission-home')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
-                         onmouseover="this.style.background='#f9f9f9'"
-                         onmouseout="this.style.background='white'">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #B8860B, #d4af37); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(184, 134, 11, 0.3);">
-                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                                </svg>
-                            </div>
-                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Mission</h3>
-                        </div>
-                        <svg id="mission-home-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
-                            <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                    </div>
-                    <div id="mission-home-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
-                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
-                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
-                                Optimally improve the health, living conditions and general education needs of 
-                                vulnerable/underserved populations globally.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Goals Accordion Item -->
-                <div class="accordion-item" style="margin-bottom: 1.5rem; background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-left: 5px solid #4a7d2a;">
-                    <div class="accordion-header" onclick="toggleAccordionHome('goals-home')" style="padding: 2rem 2.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: white; transition: background 0.3s ease;"
-                         onmouseover="this.style.background='#f9f9f9'"
-                         onmouseout="this.style.background='white'">
-                        <div style="display: flex; align-items: center; gap: 1.5rem;">
-                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #2D5016, #235a13); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 15px rgba(45, 80, 22, 0.3);">
-                                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                </svg>
-                            </div>
-                            <h3 style="font-family: 'Merriweather', serif; color: #2D5016; font-size: 1.75rem; margin: 0; font-weight: 700;">Goals</h3>
-                        </div>
-                        <svg id="goals-home-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2D5016" stroke-width="3" style="transition: transform 0.3s ease;">
-                            <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                    </div>
-                    <div id="goals-home-content" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;">
-                        <div style="padding: 0 2.5rem 2rem 2.5rem; border-top: 1px solid #e8e8e8; margin-top: 0;">
-                            <p style="color: #555; line-height: 1.9; font-size: 1.1rem; margin: 2rem 0 0 0;">
-                                Our goals encompass three main themes: improved human living conditions, global 
-                                health promotion and service learning—achieved through community engagement, 
-                                participation, empowerment and collaboration.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <script>
-            function toggleAccordionHome(id) {
-                const content = document.getElementById(id + '-content');
-                const icon = document.getElementById(id + '-icon');
-                const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
-                
-                if (isOpen) {
-                    content.style.maxHeight = '0';
-                    icon.style.transform = 'rotate(0deg)';
-                } else {
-                    content.style.maxHeight = content.scrollHeight + 'px';
-                    icon.style.transform = 'rotate(180deg)';
-                }
-            }
-        </script>
-    </section>
-
-    <!-- Call to Action -->
-    <section class="section cta-section">
-        <div class="container">
-            <div class="cta-content">
-                <h2>Make a Difference Today</h2>
-                <p>Your support helps us continue our mission to promote health and impact lives around the world.</p>
-                <div class="cta-buttons">
-                    <a href="/ways-to-give" class="btn btn-primary">Donate Now</a>
-                    <a href="/ways-to-give#volunteer" class="btn btn-secondary">Volunteer</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
+    <main id="main">
+<section class="hero2" aria-label="Welcome">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Non-profit service learning · Est. 2012</p>
+      <h1>Promoting health and impacting lives.</h1>
+      <p class="lead">Caring Hearts Global Mission Foundation advocates for improved living conditions, supports global health promotion and grows service learning, with vulnerable and underserved communities.</p>
+      <div class="cta"><a class="btn gold" href="ways-to-give.html">Donate now</a><a class="btn ghost" href="about.html">Our story</a></div>
+      <p class="photonote">Photos: the foundation's own, from February 2021.</p>
+    </div>
+    <div class="collage">
+      <figure><img src="img/hero-1.jpg" alt="Boxes of masks, gloves and supplies packed for the foundation's mission work" loading="eager"></figure>
+      <figure><img src="img/hero-2.jpg" alt="Respirators and non-skid socks sorted on a table" loading="eager"></figure>
+      <figure><img src="img/hero-3.jpg" alt="A barrel filled with adult care supplies" loading="eager"></figure>
+    </div>
+  </div>
+</section>
+<section class="sec"><div class="in">
+  <p class="kick">Who we are</p>
+  <h2>A service learning foundation with a simple vision</h2>
+  <p class="big">Caring Hearts Global Mission Foundation is a non-profit service learning entity that strongly believes in its vision: to advocate for improved human living conditions, support global health promotion and enhance service learning.</p>
+  <div class="pillars">
+    <div class="pillar"><h3>Vision</h3><p>Improving lives one mission at a time.</p></div>
+    <div class="pillar"><h3>Mission</h3><p>Optimally improve the health, living conditions and general education needs of vulnerable and underserved populations globally.</p></div>
+    <div class="pillar"><h3>Goals</h3><p>Improved human living conditions, global health promotion and service learning, through community engagement, participation, empowerment and collaboration.</p></div>
+  </div>
+</div></section>
+<section class="sec cream"><div class="in">
+  <p class="kick">Our programs</p>
+  <h2>Five ways we serve</h2>
+  <div class="progs">
+    <a class="prog" href="programs.html#disaster-relief">Disaster Relief<small>LEARN MORE</small></a>
+    <a class="prog" href="programs.html#service-learning">Service Learning<small>LEARN MORE</small></a>
+    <a class="prog" href="programs.html#health-facility">Health Facility Sponsor<small>LEARN MORE</small></a>
+    <a class="prog" href="programs.html#scholarship">Health Education Scholarship<small>LEARN MORE</small></a>
+    <a class="prog" href="programs.html#community">Community Development<small>LEARN MORE</small></a>
+  </div>
+</div></section>
+<section class="sec"><div class="in">
+  <p class="kick">From our shipments</p>
+  <h2>Supplies sorted, packed and sent with care</h2>
+  <div class="strip">
+    <img src="img/s1.jpg" alt="Adult care products and supplies on a blue sheet" loading="lazy">
+    <img src="img/s2.jpg" alt="Mixed medical supplies being sorted" loading="lazy">
+    <img src="img/s3.jpg" alt="Bags of bottles ready to pack" loading="lazy">
+    <img src="img/s4.jpg" alt="Equipment inside a blue barrel" loading="lazy">
+    <img src="img/s5.jpg" alt="Medical supplies packed in a barrel" loading="lazy">
+    <img src="img/s6.jpg" alt="Blue shipping barrels loaded into a car" loading="lazy">
+  </div>
+  <p class="cap">The foundation's own photos, February 2021. <a href="gallery.html">See the full gallery</a>.</p>
+</div></section>
+<section class="band"><h2>Help us reach the next community</h2><p>Every gift supports health, dignity and learning for people who need it most.</p><a href="ways-to-give.html">Ways to give</a><a class="alt" href="contact.html">Contact us</a></section>
+</main>
+<footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="footer-logo">
-                        <img src="Logos/Caring Hearts Logo Design-01.png" alt="CHGMF Logo">
-                    </div>
+                    <div class="footer-logo"><img src="Logos/CH-mark-clean.png" alt="Caring Hearts Global Mission Foundation logo" style="height:90px;width:auto"></div>
                     <p>Promoting health and impacting lives across communities worldwide.</p>
                     <p style="font-style: italic; color: #B8860B; margin-top: 0.5rem;">Established 2012</p>
                     <div class="footer-contact">
@@ -217,22 +120,22 @@
                 <div class="footer-col">
                     <h4>Quick Links</h4>
                     <ul class="footer-links">
-                        <li><a href="/ways-to-give#volunteer">Volunteer</a></li>
-                        <li><a href="/gallery">Gallery</a></li>
-                        <li><a href="/contact">Contact Us</a></li>
+                        <li><a href="ways-to-give.html#volunteer">Volunteer</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Navigation</h4>
                     <ul class="footer-links">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/about">About</a></li>
-                        <li><a href="/programs">Programs</a></li>
-                        <li><a href="/events">Events</a></li>
-                        <li><a href="/ways-to-give">Ways to Give</a></li>
-                        <li><a href="/testimonials">Testimonials</a></li>
-                        <li><a href="/gallery">Gallery</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="ways-to-give.html">Ways to Give</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
             </div>
@@ -240,7 +143,8 @@
                 <p>&copy; Copyright 2012 - 2026 Caring Hearts Global Mission Foundation. All rights reserved.</p>
             </div>
         </div>
-    </footer>
+    <div class="legalrow"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms of Use</a> <a href="cookies.html">Cookie Policy</a> <a href="donations.html">Donations and Refunds</a> <a href="data-deletion.html">Data Deletion Request</a></div>
+</footer>
 
     <script src="js/main.js"></script>
 </body>
