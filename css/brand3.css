@@ -107,3 +107,8 @@ a{color:inherit}
 
 .bn{box-sizing:border-box;min-width:0}
 .bn.rv{transform:translateY(26px)}.bn.rv.in{transform:none}
+
+.brand img.orig{height:62px;width:auto;margin:-4px 0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}.sf img.lk{height:120px;width:auto}
+@media(max-width:520px){.brand img.orig{height:52px}}
+
+.brand img.orig{height:66px;margin:-6px 0}.orb img{max-height:320px;width:auto;margin:0 auto}
